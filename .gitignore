@@ -1,0 +1,14 @@
+# 가상환경
+venv/
+
+# Jupyter 체크포인트
+.ipynb_checkpoints/
+
+# 시스템 파일
+.DS_Store
+__pycache__/
+*.pyc
+
+# 데이터 (용량 크면 제외, 올리고 싶으면 삭제)
+# data/*.db
+# data/*.csv
